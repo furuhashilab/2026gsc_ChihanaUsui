@@ -1,0 +1,42 @@
+{
+  "_note": "AI被験者ABテストの実験条件。ここを変えると、割り当て表と指示文がこの内容で作り直される。",
+  "seed": 20270102,
+  "repetitions_per_cell": 3,
+  "conditions": {
+    "A": "非公開",
+    "B": "公開"
+  },
+  "personas": {
+    "age": [
+      {"id": "young", "text": "20代前半の大学生"},
+      {"id": "middle", "text": "30〜40代の会社員"},
+      {"id": "senior", "text": "60代以上で、仕事を退職した人"}
+    ],
+    "game": [
+      {"id": "gamer", "text": "位置情報ゲーム（ポケモンGOなど）をよく遊ぶ"},
+      {"id": "nongamer", "text": "位置情報ゲームはほとんど遊んだことがない"}
+    ],
+    "direction": [
+      {"id": "good", "text": "方向感覚には自信がある"},
+      {"id": "poor", "text": "方向感覚に自信がなく、道に迷いやすい"}
+    ]
+  },
+  "scenarios": {
+    "destination": [
+      {"id": "park", "kind": "公園", "name": "さくら台公園"},
+      {"id": "shrine", "kind": "神社", "name": "みどり稲荷神社"},
+      {"id": "monument", "kind": "像・記念碑", "name": "平和の像"},
+      {"id": "cafe", "kind": "カフェ", "name": "喫茶こもれび"},
+      {"id": "busstop", "kind": "バス停", "name": "市役所前バス停"}
+    ],
+    "distance": [
+      {"id": "15min", "text": "近所（歩いて約15分）"},
+      {"id": "30min", "text": "ちょっと遠く（歩いて約30分）"},
+      {"id": "60min", "text": "長く歩く（歩いて約1時間）"}
+    ],
+    "setting": [
+      {"id": "alone", "text": "休日に、ひとりで散歩がてら遊ぶ"},
+      {"id": "friend", "text": "休日に、友人と2人で遊ぶ"}
+    ]
+  }
+}
